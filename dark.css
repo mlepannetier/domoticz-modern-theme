@@ -40,13 +40,15 @@ body {
     background-color: var(--dz-body-bg);
 }
 
-body,
 #content,
 #main-view {
+    background: transparent;
+}
+
+body {
     background:
         radial-gradient(ellipse at 78% 0%, rgba(50, 91, 142, .24), transparent 46%),
         linear-gradient(128deg, #071c3d 0%, #102b50 58%, #1b3454 100%);
-    background-attachment: fixed;
     color: var(--dz-body-text);
 }
 

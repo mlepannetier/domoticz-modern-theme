@@ -563,17 +563,6 @@ h3,
 
 /* Mobile / touch performance */
 @media (hover: none), (max-width: 900px) {
-    body,
-    #content,
-    #main-view {
-        background-attachment: scroll;
-    }
-
-    #content,
-    #main-view {
-        background: transparent;
-    }
-
     #holder .item {
         transition: none;
     }
