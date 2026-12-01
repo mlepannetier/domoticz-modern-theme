@@ -1,25 +1,39 @@
 # Domoticz Modern Theme
 
-Un thème sombre et compact pour Domoticz, avec des cartes bleu nuit, des
-contrôles arrondis et des états actifs orange.
+A dark, compact theme for Domoticz, with midnight-blue device cards,
+rounded controls and orange active states.
+
+## Features
+
+- Dark blue page background and compact device cards.
+- Orange border on active devices, with a rounded, softly glowing value badge.
+- Selected action buttons highlighted in orange.
+- Native Domoticz blind/dimmer slider layout preserved.
+- Titles capped at 15 px and main values at 17 px, long text kept inside its card.
+- Mobile-friendly: lightweight background and GPU-composited glow animation.
+- Respects `prefers-reduced-motion`.
 
 ## Installation
 
-1. Télécharger l’archive `domoticz-modern.zip`.
-2. Extraire le dossier `domoticz-modern`.
-3. Copier `custom.css` et `dark.css` dans le dossier du thème
-   `domoticz-modern` déjà installé sur Domoticz.
-4. Recharger l’interface avec Ctrl+F5.
+1. Download the `domoticz-modern.zip` archive.
+2. Extract the `domoticz-modern` folder.
+3. Copy `custom.css` and `dark.css` into the `domoticz-modern` theme folder
+   already installed on your Domoticz server.
+4. Reload the interface with Ctrl+F5.
 
-Le thème ne modifie aucun périphérique, IDX, script ou automatisme Domoticz.
+The theme does not change any device, IDX, script or automation in Domoticz.
 
-## Fichiers
+## Files
 
-- `custom.css` : cartes, boutons, sliders, espacements et états actifs.
-- `dark.css` : palette principale, page, navigation et formulaires.
-- `domoticz-modern.zip` : archive prête à installer.
+- `custom.css`: cards, buttons, sliders, spacing and active states.
+- `dark.css`: main palette, page, navigation and forms.
+- `domoticz-modern.zip`: ready-to-install archive.
 
-## Compatibilité
+## Compatibility
 
-Conçu pour l’interface récente de Domoticz 2026.x avec le thème
-`domoticz-modern`.
+Designed for the recent Domoticz 2026.x web interface with the
+`domoticz-modern` theme.
+
+## License
+
+Free to use and adapt.
