@@ -3,6 +3,10 @@
 A dark, compact theme for Domoticz, with midnight-blue device cards,
 rounded controls and orange active states.
 
+![Domoticz Modern Theme preview](docs/preview.png)
+
+_Preview rendered with sample devices._
+
 ## Features
 
 - Dark blue page background and compact device cards.
