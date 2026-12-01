@@ -33,7 +33,3 @@ The theme does not change any device, IDX, script or automation in Domoticz.
 
 Designed for the recent Domoticz 2026.x web interface with the
 `domoticz-modern` theme.
-
-## License
-
-Free to use and adapt.
